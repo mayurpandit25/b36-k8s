@@ -1,0 +1,20 @@
+apiVersion: apps/v1 
+kind: DaemonSet 
+metadata:  
+  name: my-daemonset 
+spec: 
+  selector:
+    matchLabels:
+      app: daemon 
+  template: 
+    metadata: 
+      name: my-daemon-template
+      labels:
+        app: daemon 
+    spec: 
+      containers:
+        - name: nginx-container
+          image: nginx:latest
+          ports:
+            - containerPort: 80
+      
