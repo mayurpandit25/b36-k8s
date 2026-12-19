@@ -4,7 +4,7 @@ metadata:
   name: mypod 
 spec: 
   nodeSelector:
-    app: frontend
+    app: backend
   containers:
     - name: nginx-container
       image: nginx:latest
